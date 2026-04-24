@@ -1,0 +1,162 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  /* Colores base - Modo Claro */
+  --background: #F3FAF3;
+  --foreground: #234427;
+
+  --card: #F2F9F9;
+  --card-foreground: #234427;
+
+  --popover: #E4F4E4;
+  --popover-foreground: #234427;
+
+  --primary: #45964C;                /* Verde 500 */
+  --primary-foreground: #F3FAF3;
+
+  --secondary: #459682;              /* Turquesa 500 */
+  --secondary-foreground: #F3FAF3;
+
+  --muted: #BFDCE2;                  /* Celeste 200 */
+  --muted-foreground: #234427;
+
+  --accent: #60A1B0;                 /* Celeste 400 */
+  --accent-foreground: #F3FAF3;
+
+  --destructive: #E53935;
+
+  --border: #C9E9CB;                 /* Verde 200 */
+  --input: #C9E9CB;
+  --ring: #60A1B0;
+
+  /* Paleta para gráficas */
+  --chart-1: #60A1B0;
+  --chart-2: #5AA792;
+  --chart-3: #6DBB74;
+  --chart-4: #84C4B1;
+  --chart-5: #93C3CD;
+
+  /* Sidebar */
+  --sidebar: #F2F9F9;
+  --sidebar-foreground: #234427;
+  --sidebar-primary: #45964C;
+  --sidebar-primary-foreground: #F3FAF3;
+  --sidebar-accent: #60A1B0;
+  --sidebar-accent-foreground: #F3FAF3;
+  --sidebar-border: #BFDCE2;
+  --sidebar-ring: #60A1B0;
+}
+
+.dark {
+  /* Colores base - Modo Oscuro */
+  --background: #0F2412;
+  --foreground: #E4F4E4;
+
+  --card: #1A2A32;
+  --card-foreground: #E4F4E4;
+
+  --popover: #234427;
+  --popover-foreground: #F3FAF3;
+
+  --primary: #45964C;
+  --primary-foreground: #F3FAF3;
+
+  --secondary: #459682;
+  --secondary-foreground: #F3FAF3;
+
+  --muted: #2D414C;
+  --muted-foreground: #9FD6A4;
+
+  --accent: #84C4B1;
+  --accent-foreground: #F3FAF3;
+
+  --destructive: #E57373;
+
+  --border: #2B5451;
+  --input: #233E38;
+  --ring: #60A1B0;
+
+  /* Paleta para gráficas */
+  --chart-1: #60A1B0;
+  --chart-2: #5AA792;
+  --chart-3: #6DBB74;
+  --chart-4: #84C4B1;
+  --chart-5: #93C3CD;
+
+  /* Sidebar */
+  --sidebar: #1A2A32;
+  --sidebar-foreground: #E4F4E4;
+  --sidebar-primary: #45964C;
+  --sidebar-primary-foreground: #F3FAF3;
+  --sidebar-accent: #60A1B0;
+  --sidebar-accent-foreground: #F3FAF3;
+  --sidebar-border: #2B5451;
+  --sidebar-ring: #60A1B0;
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("/image/fondo-header.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  z-index: -1;
+}
+
