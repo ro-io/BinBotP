@@ -36,14 +36,14 @@ export function AlertSection() {
 
       <section className="mb-6">
         <h2 className="text-lg font-semibold mb-2 text-gray-700 dark:text-gray-300">
-          🌧️ Lluvia
+          Lenado de contenedores
         </h2>
-        <Alert className="mb-3">
+        <Alert className="mb-3 bg-[#00336680]">
           <Terminal className="h-4 w-4 text-blue-500" />
           <AlertTitle>Intensidad</AlertTitle>
           <AlertDescription>{lluvia}</AlertDescription>
         </Alert>
-        <Alert>
+        <Alert className="bg-[#00336680]">
           <Terminal className="h-4 w-4 text-blue-500" />
           <AlertTitle>Prolongada</AlertTitle>
           <AlertDescription>{lluviaProlongada}</AlertDescription>
@@ -52,9 +52,9 @@ export function AlertSection() {
 
       <section>
         <h2 className="text-lg font-semibold mb-2 text-gray-700 dark:text-gray-300">
-          🌱 Humedad del Suelo
+          Actualización de rutas
         </h2>
-        <Alert>
+        <Alert className="bg-[#00336680]">
           <Terminal className="h-4 w-4 text-green-500" />
           <AlertTitle>Estado</AlertTitle>
           <AlertDescription>{humedad}</AlertDescription>
@@ -67,7 +67,7 @@ export function AlertSection() {
 // Panel fijo solo para pantallas grandes
 export function AlertPanelFijo() {
   return (
-    <div className="hidden md:block fixed top-16 right-0 w-64 h-[calc(100vh-4rem)] p-4 overflow-y-auto bg-white dark:bg-[#1a1a1a] border-l border-gray-300 dark:border-gray-700 shadow z-40">
+    <div className="hidden md:block fixed top-16 right-0 w-64 h-[calc(100vh-4rem)] p-4 overflow-y-auto bg-[#00336680] border-l border-gray-300 dark:border-gray-700 shadow z-40">
       <AlertSection />
     </div>
   )
